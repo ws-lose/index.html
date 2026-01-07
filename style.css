@@ -1,0 +1,51 @@
+body {
+    padding-top: 70px;
+}
+
+.navbar.navbar-dark.bg-primary {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 5px;
+    z-index: 1030;
+}
+
+.navbar-brand {
+    font-family: "Wall Hunter Demo";
+    font-size: 30px;
+    color: #fff;
+}
+
+.carousel-item {
+    height: 500px;
+    justify-content: center;
+    align-items: center;
+}
+
+.carousel-inner {
+    height: 500px;
+}
+
+.carousel-inner img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    -webkit-box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    -moz-box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 5px;
+    border-radius: 10px;
+}
+
+@font-face {
+    font-family: "Wall Hunter Demo";
+    src: url("C:\Users\THINKPAD X280\Documents\index.html\fonts\Wall Hunter Demo.ttf") format('truetype');
+    font-weight: normal;
+}
