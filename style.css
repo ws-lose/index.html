@@ -14,9 +14,16 @@ body {
 }
 
 .navbar-brand {
-    font-family: "Wall Hunter Demo";
+    font-family: 'Wall Hunter Demo', cursive;
     font-size: 30px;
     color: #fff;
+    italic {
+        font-size: 20px;
+        font-style: italic;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        color: rgba(211, 211, 211, 0.623);
+        display: inline-block;
+    }
 }
 
 .carousel-item {
@@ -42,10 +49,4 @@ body {
     background-color: rgba(0, 0, 0, 0.5);
     padding: 5px;
     border-radius: 10px;
-}
-
-@font-face {
-    font-family: "Wall Hunter Demo";
-    src: url("C:\Users\THINKPAD X280\Documents\index.html\fonts\Wall Hunter Demo.ttf") format('truetype');
-    font-weight: normal;
 }
